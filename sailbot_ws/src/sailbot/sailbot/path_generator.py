@@ -458,7 +458,7 @@ class PathGenerator(LifecycleNode):
             return True
 
         #If wind shift is too large, replan
-        if self.wind_angle_deg is None or self.wind_angle_at_plan is None:
+        if self.wind_angle_deg is not None or self.wind_angle_at_plan is not None:
             wind_shift = abs((self.wind_angle_deg - self.wind_angle_at_plan + 180) % 360 - 180)
             if wind_shift > self.replan_wind_shift_degrees:
                 return True
