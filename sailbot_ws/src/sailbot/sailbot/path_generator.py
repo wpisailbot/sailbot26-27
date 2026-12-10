@@ -443,9 +443,6 @@ class PathGenerator(LifecycleNode):
         :param now: The current time in seconds.
         :return: True if the path should be recalculated, False otherwise.
         """
-        if (now - self.last_recalculation_time) <= self.min_path_recalculation_interval_seconds:
-            return False
-
         if now - self.last_replan_check_time < 1.0:
             return False
         self.last_replan_check_time = now
