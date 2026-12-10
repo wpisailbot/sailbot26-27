@@ -87,8 +87,8 @@ path_generator:
         buoy_threat_size_map_units: 1.0
         buoy_threat_guassian_intensity: 0.8
         min_path_recalculation_interval_seconds: 10.0
-        replan_distance_from_path: 10.0 #replan if cross track error exceeds this much since last plan
-        replan_wind_shift_degrees: 25.0 #replan if wind changes by this much since last plan
+        replan_distance_from_path: 10.0 #replan if distance from path exceeds this much since last plan (meters)
+        replan_wind_shift_degrees: 5.0 #replan if wind changes by this much since last plan (degrees)
       navigation:
         buoy_snap_distance_meters: 10.0
         loop_path: True
